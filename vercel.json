@@ -1,0 +1,20 @@
+{
+  "rewrites": [
+    { "source": "/actions.json", "destination": "/api/actions-manifest" },
+    { "source": "/api/actions/guard", "destination": "/api/actions-guard" },
+    { "source": "/api/agent/dd", "destination": "/api/agent-dd" },
+    { "source": "/api/agent/swap-guard", "destination": "/api/agent-swap-guard" },
+    { "source": "/api/agent/scout", "destination": "/api/agent-scout" },
+    { "source": "/api/agent/treasury", "destination": "/api/agent-treasury" }
+  ],
+  "headers": [
+    {
+      "source": "/(actions\\.json|api/actions/.*)",
+      "headers": [
+        { "key": "Access-Control-Allow-Origin", "value": "*" },
+        { "key": "Access-Control-Allow-Methods", "value": "GET,POST,OPTIONS" },
+        { "key": "Access-Control-Allow-Headers", "value": "Content-Type, Authorization, Content-Encoding, Accept-Encoding" }
+      ]
+    }
+  ]
+}

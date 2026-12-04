@@ -1,0 +1,17 @@
+{
+  "name": "geckoguard-agent",
+  "version": "1.0.0",
+  "description": "Autonomous Grounded Solana Due-Diligence, Swap-Price Guard, Pool Scout & Treasury Policy Agent + MCP Server powered by CoinGecko Pro API",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "mcp": "node mcp/server.mjs",
+    "cli": "node cli/agent.mjs",
+    "test": "node --test test/agent.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
